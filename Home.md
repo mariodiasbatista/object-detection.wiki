@@ -1,6 +1,7 @@
 # YOLO (You Only Look Once) 
 
 **Welcome to the object-detection project using YOLO !**
+YOLO is a real-time object detection algorithm that detects multiple objects in a single pass through a neural network.
 
 Here we are going to address all the findings related to this demo project.
 This involve also code and several small snippets but the important is to understand the process.
