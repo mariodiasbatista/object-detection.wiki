@@ -9,7 +9,8 @@ This involve also code and several small snippets but the important is to unders
 
 # YOLO versions
 
-YOLO as been around since 2016 and if i would take 2 main date references in is lifetime it would be before YOLOv4 (Apr 2020) were its was support on Darknet a neural network framework written in C and CUDA 
+YOLO as been around since 2016 and if i would take 2 main date references in is lifetime,
+it would be before YOLOv4 (Apr 2020) were its was support on Darknet a neural network framework written in C and CUDA 
 and after YOLOv5 (Jun 2020) when it was built using PyTorch an open-source machine learning framework used to build and train deep learning models, currently supported by a company name Ultralytics.
 
 Here a list of YOLO versions with their release dates.
