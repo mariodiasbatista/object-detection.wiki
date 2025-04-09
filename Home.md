@@ -32,14 +32,12 @@ Here a list of YOLO versions with their release dates.
 # Dependencies
 
 Yolo has some dependencies that are required for optimal results:
-* Hardware
- * any system with GPU essential to optimization +refencial NVIDIA (check this info about GPU)
-* Software 
-  * python
- *  this demo will be using python to the training and inference
- * ultralytics package is an all-in-one Python library developed by Ultralytics that provides tools for training, validating, and deploying YOLO
- * pyTorch, a popular deep learning library
- * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs
+* System with GPU is essential to train and inference, strongly recommend  NVIDIA GPU(check this info about GPU) because is fully supported by PyTorch another dependency of this project
+* Python the programming language with easy access to several libraries like PyTorch, TensorFlow, OpenCV, Ultralytics 
+ (this demo will be using python to the training and inference, but we could use the bash script to direct access to YOLO command )
+ * Ultralytics package is an all-in-one Python library developed by Ultralytics that provides tools for training, validating, and deploying YOLO
+ * PyTorch, a popular deep learning library
+ * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs proving the full power of the GPU for what is intended.
 
 
 # Installation
