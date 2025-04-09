@@ -37,7 +37,7 @@ Yolo has some dependencies that are required for optimal results:
  (this demo will be using python to the training and inference, but we could use the bash script to direct access to YOLO command )
  * Ultralytics package is an all-in-one Python library developed by Ultralytics that provides tools for training, validating, and deploying YOLO
  * PyTorch, a popular deep learning library
- * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs proving the full power of the GPU for what is intended.
+ * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs providing the full power of the GPU for what is intended.
 
 With this script you will check if we have full dependencies installed
 _**ffdsfsdfsdfsf**_
