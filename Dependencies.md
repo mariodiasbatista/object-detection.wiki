@@ -1,3 +1,4 @@
+# YOLO Dependencies
 Yolo has some dependencies that are required for optimal results:
 * System with GPU is essential to train and inference, strongly recommend  NVIDIA GPU(check this info about GPU) because is fully supported by PyTorch another dependency of this project
 * Python the programming language with easy access to several libraries like PyTorch, TensorFlow, OpenCV, Ultralytics 
@@ -6,5 +7,6 @@ Yolo has some dependencies that are required for optimal results:
  * PyTorch, a popular deep learning library
  * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs providing the full power of the GPU for what is intended.
 
+# Dependencies Installation
 With this script you will check if we have full dependencies installed
 _**ffdsfsdfsdfsf**_
