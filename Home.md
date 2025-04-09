@@ -35,7 +35,7 @@ Yolo has some dependencies that are required for optimal results:
 * Hardware
  * any system with GPU essential to optimization +refencial NVIDIA (check this info about GPU)
 * Software 
- * python
+  * python
  *  this demo will be using python to the training and inference
  * ultralytics package is an all-in-one Python library developed by Ultralytics that provides tools for training, validating, and deploying YOLO
  * pyTorch, a popular deep learning library
