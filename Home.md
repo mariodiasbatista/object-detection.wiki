@@ -39,5 +39,7 @@ Yolo has some dependencies that are required for optimal results:
  * PyTorch, a popular deep learning library
  * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs proving the full power of the GPU for what is intended.
 
+With this script you will check if we have full dependencies installed
+_**ffdsfsdfsdfsf**_
 
 # Installation
