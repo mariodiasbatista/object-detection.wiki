@@ -11,5 +11,4 @@ Yolo has some dependencies that are required for optimal results:
 
 # Dependencies Installation
 With this script you will check if we have all dependencies installed.
-
-_**ffdsfsdfsdfsf**_
+[https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.sh](https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.sh)
