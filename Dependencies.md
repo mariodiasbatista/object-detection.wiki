@@ -11,4 +11,23 @@ Yolo has some dependencies that are required for optimal results:
 
 # Dependencies Installation
 With this script you will check if we have all dependencies installed.
+
 [https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.sh](https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.sh)
+
+If the script returns **Not connected to a GPU** its means that GPU is not present so as mention before **GPU** is a key component on the training but on the inference we can stick to **CPU**.
+
+If the script returns **Need to install Python** so we need to install Python. 
+To install:
+
+`sudo apt install`
+
+`sudo apt upgrade`
+
+`sudo apt install python3`
+
+After installing Python re-run dependency_check.sh or `pip --version` to double-check.
+
+From this point after Python is installed all the remaining dependencies will imported in python script, so we start checking remaining dependencies by a python script and not by bash script.
+
+
+
