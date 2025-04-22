@@ -27,7 +27,7 @@ apt upgrade
 apt install python3
 ``` 
 
-After installing Python re-run dependency_check.sh or `pip --version` to double-check.
+After installing Python re-run [dependency_check.sh](https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.sh) or `pip --version` to double-check.
 
 From this point after Python is installed and all the remaining dependencies will imported in python script, so we start checking remaining dependencies by a python script and not by bash script.
 
