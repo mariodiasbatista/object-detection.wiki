@@ -16,18 +16,20 @@ With this script you will check if we have all dependencies installed.
 
 If the script returns **Not connected to a GPU** its means that GPU is not present so as mention before **GPU** is a key component on the training but on the inference we can stick to **CPU**.
 
-If the script returns **Need to install Python** so we need to install Python. 
+If the script returns **Need to install Python** lets install Python. 
 To install:
 
-`sudo apt install`
+```
+apt install
 
-`sudo apt upgrade`
+apt upgrade
 
-`sudo apt install python3`
+apt install python3
+``` 
 
 After installing Python re-run dependency_check.sh or `pip --version` to double-check.
 
-From this point after Python is installed all the remaining dependencies will imported in python script, so we start checking remaining dependencies by a python script and not by bash script.
+From this point after Python is installed and all the remaining dependencies will imported in python script, so we start checking remaining dependencies by a python script and not by bash script.
 
 
 
