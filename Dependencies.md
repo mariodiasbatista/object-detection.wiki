@@ -17,6 +17,7 @@ With this script you will check if we have all dependencies installed.
 If the script returns **Not connected to a GPU** its means that GPU is not present so as mention before **GPU** is a key component on the training but on the inference we can stick to **CPU**.
 
 If the script returns **Need to install Python** lets install Python. 
+
 To install:
 
 ```
