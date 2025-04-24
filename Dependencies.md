@@ -25,7 +25,11 @@ apt install
 apt upgrade
 
 apt install python3
+``` 
 
+After installing Python we need to install Ultralytics package by the Python package installer (pip)
+
+``` 
 apt install python3-pip
 
 pip install ultralytics
