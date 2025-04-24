@@ -25,6 +25,8 @@ apt install
 apt upgrade
 
 apt install python3
+
+apt install python3-pip
 ``` 
 
 After installing Python re-run [dependency_check.sh](https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.sh) or `pip --version` to double-check.
