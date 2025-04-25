@@ -19,4 +19,5 @@ There are the most know options until this date :
        * Jetson Orion Nano 8gb - Ideal for edge AI/Robotics in training and inference
        * Jetson Nano B01 - Ideal for low power small AI models in training and inference
   
-
+# Better resources better project results, how to measure
+ 
