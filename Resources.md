@@ -1,3 +1,4 @@
+# What to choose 
 The resources are a very important factor if we want to achived optimal result in training or inference like i mention [here](https://github.com/mariodiasbatista/object-detection/wiki/Dependencies#yolo-dependencies).
 But GPU cost depending of your pricing plan or of your hosted GPU server time it can be very high.
 So i created this section to present several options to choose depending of your project objectives:
