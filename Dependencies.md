@@ -40,5 +40,7 @@ After installing Python re-run [dependency_check.sh](https://github.com/mariodia
 
 From this point after Python and Ultralytics package are installed and all the remaining dependencies will be imported in python script, so we start checking remaining dependencies by a python script and not by bash script.
 
+[https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.py](https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.py)
+
 
 
