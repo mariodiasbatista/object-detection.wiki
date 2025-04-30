@@ -1,13 +1,17 @@
 # What to choose 
 The resources are a very important factor if we want to achieve optimal result in training or inference like i mention [here](https://github.com/mariodiasbatista/object-detection/wiki/Dependencies#yolo-dependencies).
-But GPU cost depending of your pricing plan or of your hosted GPU server time it can be very high.
-So i created this section to present several options to choose depending of your project objectives:
+
+But **GPU** cost depending of your pricing plan or of your hosted GPU server time it can be very high.
+
+So i created this section to present some options to choose depending of your project objectives:
 
  * For training and inference with GPU cloud options
    * [Google Colab](https://colab.research.google.com)
      * Free and paid version **Colab Pro** not so expensive.
    * [Runpod](https://www.runpod.io/pricing)
      * Several options to different project objectives and different prices
+   * [DigitalOcean](https://www.digitalocean.com/pricing/gpu-droplets)
+     * Several droplets to different project objectives and different prices
    * Other options on the market always appearing
 
  * For inference without GPU
