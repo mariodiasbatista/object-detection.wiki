@@ -22,13 +22,11 @@ There are the most know options until this date :
 # TOPS (Tera Operations Per Second)
  It is a unit of measurement that indicates how many trillion operations a processing unit (like a CPU, GPU, or AI accelerator) can perform in one second.
 
-In the context of AI:
-
 It is commonly used to measure the performance of hardware designed for machine learning tasks.
 
-Higher TOPS generally means faster and more efficient processing of AI models, especially for tasks like inference or training.
+Higher TOPS generally means faster and more efficient processing of AI models.
 
-For example, an AI chip with 100 TOPS can perform 100 trillion operations every second, which is crucial for real-time applications like autonomous driving, robotics, or edge AI
+For example, an AI chip with 100 TOPS can perform 100 trillion operations every second, which is crucial for real-time applications like autonomous driving, robotics, or edge AI.
 
 So TOPS refer to inference speed on the other side FLOPS (floating-point operations per second) refer to training power.
 
