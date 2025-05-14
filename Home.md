@@ -28,3 +28,7 @@ Here a list of YOLO versions with their release dates.
 | YOLOv9             | Nov 2023     | By Ultralytics, focuses on quantization, performance                 |
 | YOLOv10            | Apr 2024     | By Ultralytics, added faster inference & RT-DETR support             |
 | YOLOv11            | Mar 2025     | Latest version, focused on transformer integration, performance & multi-task learning |
+
+# Train
+
+# Inference
