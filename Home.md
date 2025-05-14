@@ -7,7 +7,7 @@ YOLO is a real-time object detection algorithm that detects multiple objects in 
 Here we are going to address all the findings related to this demo project.
 This involve also code and several small snippets but the important is to understand the process.
 
-# 🔖 YOLO versions
+## 🔖 YOLO versions
 
 YOLO as been around since 2016 and if i would take 2 main date references in is lifetime,
 it would be before YOLOv4 (Apr 2020) were its was support on Darknet a neural network framework written in C and CUDA 
