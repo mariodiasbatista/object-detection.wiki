@@ -1,6 +1,6 @@
 For all the presented scenarios the training is done using the same process and repeating the training until we achieve the optimal results, lets check what needs to be done to obtain optimal training:
 
-1. Create a dataset, we can use a already created dataset as on Scenario 2 or create our own dataset as on Scenario 1
+1. Create a dataset, we can use a already created dataset as on Scenario 1 or create our own dataset as on Scenario 2
 2. Define a pattern to be detected on this case lets try to **Detect Rotten Apples** so we need to get around 600 pictures of different rotten apples 
 3. Create the **configs_model.yaml** important to have the dataset settings.
 4. If we are creating the dataset from scratch we need to label the images with one class **rotten apple** 
