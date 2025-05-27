@@ -9,11 +9,11 @@ For all the presented scenarios the training is done using the same process and 
 
 # Scenario 1
 
-### Train with annotated Images from [Open Images Dataset](https://storage.googleapis.com/openimages/web/visualizer/index.html) (easy process)
+### Train with annotated Images from [Open Images Dataset](https://storage.googleapis.com/openimages/web/visualizer/index.html) (fine tunning)
 
 # Scenario 2
 
-### Train with custom anotated Images from the user (hard process)
+### Train with custom annotated Images from the user (training form scratch)
 
 # Scenario 3
 
