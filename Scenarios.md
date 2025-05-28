@@ -6,6 +6,7 @@ For all the presented scenarios the training is done using the same process and 
 4. If we are creating the dataset from scratch we need to label the images with one class **rotten apple** 
 5. Get 10 pictures of **rotten apples** not used on training and 10 pictures of **fresh apples**, lets save that to understand we if achieve optimal results.
 
+![Flow](scenarios/flow.gif)
 
 # Scenario 1
 
