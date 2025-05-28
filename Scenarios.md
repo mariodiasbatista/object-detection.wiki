@@ -10,7 +10,7 @@ On the presented scenarios the training is done using the same process and repea
 5. Save the Training, the default path is alwayss runs/detect/train**[n]**/weights/last.pt
    *  **[n]** is for the number of train repetitions being the last better then the previous
    *  last.pt is the Model file result of the train  
-6. Evaluate the Model, with mode=val, it will return a set of graphic and metrics to check confidence level of the detection
+6. Evaluate the Model, with mode=val, it will return a set of graphics and metrics to check confidence level of the detection
 7. Define Confidence, if the model after a series of trainings its not satisfying you can define a confidence on the prediction (conf=0.5), by this all patterns with confidence above 0.5 will not be detected.
 8. Test the Model, get 10 pictures of **rotten apples** not used on training and 10 pictures of **fresh apples**, lets save that to understand we if achieve optimal results by predicting on the detection.
 If not satisfied repeat the Training flow.
