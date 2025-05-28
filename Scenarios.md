@@ -1,12 +1,20 @@
-For all the presented scenarios the training is done using the same process and repeating the training until we achieve the optimal results, lets check what needs to be done to obtain optimal training:
+On the presented scenarios the training is done using the same process and repeating the training until we achieve the optimal results, lets check what needs to be done to obtain optimal training:
+
+![Flow](https://raw.githubusercontent.com/mariodiasbatista/object-detection/refs/heads/main/scenarios/flow.gif)
 
 1. Create a dataset, we can use a already created dataset as on Scenario 1 or create our own dataset as on Scenario 2
 2. Define a pattern to be detected on this case lets try to **Detect Rotten Apples** so we need to get around 600 pictures of different rotten apples 
 3. Create the **configs_model.yaml** important to have the dataset settings.
-4. If we are creating the dataset from scratch we need to label the images with one class **rotten apple** 
-5. Get 10 pictures of **rotten apples** not used on training and 10 pictures of **fresh apples**, lets save that to understand we if achieve optimal results.
-
-![Flow](https://raw.githubusercontent.com/mariodiasbatista/object-detection/refs/heads/main/scenarios/flow.gif)
+   If we are creating the dataset from scratch we need to label the images with one class **rotten apple** 
+4. Begin the training configure between 10 to 20 epocs.
+5. Save the training the default path is alwayss runs/detect/train**[n]**/weights/last.pt
+   *  **[n]** is for the number of train repetitions being the last better then the previous
+   *  last.pt is the Model file result of the train  
+6. Evaluate the Model, with mode=val, it will return a set of graphic and metrics to check confidence level of the detection
+7. Define Confidence, if the model after a series of trainings its not satisfying you can define a confidence on the prediction (conf=0.5), by this all patterns with confidence above 0.5 will not be detected.
+8. Test the Model, get 10 pictures of **rotten apples** not used on training and 10 pictures of **fresh apples**, lets save that to understand we if achieve optimal results by predicting on the detection.
+If not satisfied repeat the Training flow.
+9. If the Model is detecting with confidence is ready for **Inference**.
 
 # Scenario 1
 
