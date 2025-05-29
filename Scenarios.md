@@ -6,10 +6,10 @@ On the presented scenarios the training is done using the same process and repea
 2. Define a Pattern to be detected on this case lets try to **Detect Rotten Apples** so we need to get around 600 pictures of different rotten apples 
 3. Create the Dataset **configs_model.yaml** important to have the dataset settings.
    If we are creating the dataset from scratch we need to label the images with one class **rotten apple** 
-4. Begin the Training, configure between 10 to 20 epocs.
-5. Save the Training, the default path is alwayss runs/detect/train**[n]**/weights/last.pt
+4. Begin the Training, configure between 10 to 20 epochs.
+5. Save the Training, the default path is always runs/detect/train**[n]**/weights/last.pt
    *  **[n]** is for the number of train repetitions being the last better then the previous
-   *  last.pt is the Model file result of the train  
+   *  last.pt is the Model file result of the training 
 6. Evaluate the Model, with mode=val, it will return a set of graphics and metrics to check confidence level of the detection
    * best.pt is the Model file with best optimal results to be evaluated 
 7. Define Confidence, if the model after a series of trainings its not satisfying you can define a confidence on the prediction (conf=0.5), by this all patterns with confidence above 0.5 will not be detected.
