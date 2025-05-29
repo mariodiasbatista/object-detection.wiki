@@ -2,7 +2,7 @@ On the presented scenarios the training is done using the same process and repea
 
 ![Flow](https://raw.githubusercontent.com/mariodiasbatista/object-detection/refs/heads/main/scenarios/flow.gif)
 
-1. Create a Dataset, we can use a already created dataset as on Scenario 1 or create our own dataset as on Scenario 2
+1. Create a Dataset, we can use an already created dataset as on Scenario 1 or create our own dataset as on Scenario 2
 2. Define a Pattern to be detected on this case lets try to **Detect Rotten Apples** so we need to get around 600 pictures of different rotten apples 
 3. Create the Dataset **configs_model.yaml** important to have the dataset settings.
    If we are creating the dataset from scratch we need to label the images with one class **rotten apple** 
