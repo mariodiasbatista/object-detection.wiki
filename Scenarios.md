@@ -19,30 +19,30 @@ If not satisfied repeat the Training flow.
 
 ---
 
-# Scenario 1
+# ✅Scenario 1
 
 ### Train with annotated Images from [Open Images Dataset](https://storage.googleapis.com/openimages/web/visualizer/index.html) (fine tunning)
 
 ---
 
-# Scenario 2
+# ✅Scenario 2
 
 ### Train with custom annotated Images from the user (training form scratch)
 
 ---
 
-# Scenario 3
+# ✅Scenario 3
 
 ### Inference, put the trained model detecting on image
 
 ---
 
-# Scenario 4
+# ✅Scenario 4
 
 ### Inference, put the trained model detecting on video
 
 ---
 
-# Scenario 5
+# ✅Scenario 5
 
 ### Check all Results
