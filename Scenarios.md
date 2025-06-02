@@ -17,21 +17,31 @@ On the present scenarios the training is done using the same base process and re
 If not satisfied repeat the Training flow.
 9. If the Model is detecting with confidence is ready for **Inference**.
 
+---
+
 # Scenario 1
 
 ### Train with annotated Images from [Open Images Dataset](https://storage.googleapis.com/openimages/web/visualizer/index.html) (fine tunning)
+
+---
 
 # Scenario 2
 
 ### Train with custom annotated Images from the user (training form scratch)
 
+---
+
 # Scenario 3
 
 ### Inference, put the trained model detecting on image
 
+---
+
 # Scenario 4
 
 ### Inference, put the trained model detecting on video
+
+---
 
 # Scenario 5
 
