@@ -1,4 +1,4 @@
-On the present scenarios the training is done using the same base process and repeating the training until we achieve the optimal results, lets check the flow for what needs to be done to obtain optimal results:
+On the present scenarios the training is done using the same base process and repeating the training until we achieve the best output, lets check the flow for what needs to be done to obtain optimal results:
 
 ![Flow](https://raw.githubusercontent.com/mariodiasbatista/object-detection/refs/heads/main/scenarios/flow.gif)
 
