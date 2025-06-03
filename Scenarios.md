@@ -30,9 +30,12 @@ If not satisfied repeat the Training flow.
 ### Train with custom annotated Images from the user (training form scratch)
 
 In this scenario downloaded 600 pictures from a source with rotten apples pictures
+
 (https://www.kaggle.com/datasets/muhriddinmuxiddinov/fruits-and-vegetables-dataset).
 
-As this data was not labelled with class **Rotten Apple** the labelling was done using a online labelling tool https://www.makesense.ai/.
+As this data was not labelled with class **Rotten Apple** the labelling was done using a online labelling tool https://www.makesense.ai/ for 600 images.
+
+Also a set of 10 images of Rotten Apples not used to label for the training and 10 Images of Fresh Apples where saved to test to check the model results.  
 
 ---
 
