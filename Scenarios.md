@@ -27,7 +27,7 @@ If not satisfied repeat the Training flow.
 
 # ✅Scenario 2
 
-### Train with custom annotated Images from the user (training form scratch)
+### Train with custom annotated Images from the user (training from scratch)
 
 In this scenario downloaded 600 pictures from a source with rotten apples pictures
 
