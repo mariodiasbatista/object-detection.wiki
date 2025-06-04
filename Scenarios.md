@@ -38,10 +38,16 @@ As this data was not labelled with class **Rotten Apple** the labelling was done
 Also a set of 10 images of Rotten Apples not used to label for the training and 10 Images of Fresh Apples where saved to test to check the model results.  
 
 The remaining process is relative to the training itself using python script to execute yolo command.
-Pithon script here --->
 
-The desirable result were achieved using 3 training repetitions and defining confidence level higher then 0.5
+Python script here --->
 
+Script Execution-->
+
+Google Collab access to check execution --> 
+
+Results:
+
+The desirable results were achieved using 3 training repetitions and defining confidence level higher then 0.5
 
 ---
 
