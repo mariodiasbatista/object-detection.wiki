@@ -1,4 +1,4 @@
-# Script
+# 📝 Script
 For the installation of YOLO first check if all dependencies are ok [here](https://github.com/mariodiasbatista/object-detection/wiki/Dependencies) .
 
 After all dependencies installed run the python script 
@@ -7,7 +7,9 @@ this will install official library maintained by Ultralytics for running YOLO mo
 
 After the installation is finished we are good to go. 
 
-# Detection Test
+---
+
+# 🔍 Detection Test
 A good way to check if its all ok to inference and detector is to execute this python script 
 [test_yolo_detection.py](https://github.com/mariodiasbatista/object-detection/blob/main/test_yolo_detection.py)
 this will run YOLO on the [test image](https://github.com/mariodiasbatista/object-detection/blob/main/test_detector.jpg)
