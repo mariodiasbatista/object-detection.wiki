@@ -1,4 +1,4 @@
-# What to choose 
+# 🔲 What to choose 
 The resources are a very important factor if we want to achieve optimal result in training or inference like i mention [here](https://github.com/mariodiasbatista/object-detection/wiki/Dependencies#yolo-dependencies).
 
 But **GPU** cost depending of your pricing plan or of your hosted GPU server time it can be very high.
@@ -23,7 +23,7 @@ There are the most know options until this date :
        * Jetson Orion Nano 8gb - Ideal for edge AI/Robotics in training and inference
        * Jetson Nano B01 - Ideal for low power small AI models in training and inference
   
-# TOPS (Tera Operations Per Second)
+# 📈 TOPS (Tera Operations Per Second)
  It is a unit of measurement that indicates how many trillion operations a processing unit (like a CPU, GPU, or AI accelerator) can perform in one second.
 
 It is commonly used to measure the performance of hardware designed for machine learning tasks.
