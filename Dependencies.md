@@ -9,6 +9,8 @@ Yolo has some dependencies that are required for optimal results:
  * CUDA is a parallel computing platform and programming model developed by NVIDIA that lets you run code on NVIDIA GPUs providing the full power of the 
    GPU for what is intended, this is important for training and inference
 
+---
+
 # ⬇️ Dependencies Installation
 With this script you will check if we have all dependencies installed.
 
@@ -41,6 +43,3 @@ After installing Python re-run [dependency_check.sh](https://github.com/mariodia
 From this point after Python and Ultralytics package are installed and all the remaining dependencies will be imported in python script, so we start checking remaining dependencies by a python script and not by bash script.
 
 [https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.py](https://github.com/mariodiasbatista/object-detection/blob/main/dependency_check.py)
-
-
-
