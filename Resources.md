@@ -22,6 +22,8 @@ So i created this section to present some options to choose depending of your pr
 There are the most know options until this date : 
        * Jetson Orion Nano 8gb - Ideal for edge AI/Robotics in training and inference
        * Jetson Nano B01 - Ideal for low power small AI models in training and inference
+
+---
   
 # 📈 TOPS (Tera Operations Per Second)
  It is a unit of measurement that indicates how many trillion operations a processing unit (like a CPU, GPU, or AI accelerator) can perform in one second.
